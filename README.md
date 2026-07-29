@@ -59,8 +59,6 @@ Interactive dashboard using Python and Power BI.
 
 - ⚛️ React.js
 - 🎨 Tailwind CSS
-- 📱 Flutter
-- ✨ UI/UX Design
 
 ---
 
@@ -74,5 +72,5 @@ Interactive dashboard using Python and Power BI.
 ---
 
 <p align="center">
-<i>"Design with purpose. Develop with passion."</i> ✨
+<i>"Great interfaces are invisible—they let users focus on what they want to accomplish."</i> ✨
 </p>
