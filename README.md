@@ -5,7 +5,7 @@
 </h3>
 
 <p align="center">
-I enjoy creating responsive, user-friendly, and modern web interfaces. Passionate about turning ideas into interactive digital experiences.
+Passionate about building responsive, accessible, and user-friendly web applications.
 </p>
 
 ---
@@ -13,10 +13,10 @@ I enjoy creating responsive, user-friendly, and modern web interfaces. Passionat
 ## 👩‍💻 About Me
 
 - 🎓 Bachelor's Degree in Informatics - Syiah Kuala University
-- 🌱 Currently learning **React.js** and improving my Frontend skills
-- 🎨 Passionate about UI/UX and responsive web design
-- 🚀 Love building clean and interactive web applications
-- 💡 Always excited to learn new technologies
+- 💻 Passionate about Frontend Development
+- 🎨 Interested in UI/UX Design and Responsive Web Design
+- 🌱 Currently learning **React.js** and **Tailwind CSS**
+- 🚀 Always learning and improving my skills
 
 ---
 
@@ -28,16 +28,16 @@ I enjoy creating responsive, user-friendly, and modern web interfaces. Passionat
 <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,flutter" />
 </p>
 
+### Backend (Basic)
+
+<p>
+<img src="https://skillicons.dev/icons?i=php,laravel,firebase,mysql" />
+</p>
+
 ### Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=figma,git,github,vscode" />
-</p>
-
-### Familiar With
-
-<p>
-<img src="https://skillicons.dev/icons?i=php,laravel,mysql,firebase,python" />
+<img src="https://skillicons.dev/icons?i=figma,git,github,vscode,postman" />
 </p>
 
 ---
@@ -45,35 +45,17 @@ I enjoy creating responsive, user-friendly, and modern web interfaces. Passionat
 ## 🚀 Featured Projects
 
 ### 💬 Mobile Chat Application
-Flutter application with language translation feature.
+Flutter-based chat application with language translation feature.
 
 ### 🏫 E-Layanan Dinas Pendidikan Aceh
-Web-based administration system built with Laravel.
+Web-based administration system built using Laravel.
 
 ### 📊 Data Analysis Dashboard
 Interactive dashboard using Python and Power BI.
 
 ---
 
-## 📈 GitHub Stats
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=maulidyamnda&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maulidyamnda&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=maulidyamnda&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-## 🌱 Currently Learning
+## 📚 Currently Learning
 
 - ⚛️ React.js
 - 🎨 Tailwind CSS
@@ -82,6 +64,15 @@ Interactive dashboard using Python and Power BI.
 
 ---
 
-## 💡 Favorite Quote
+## 🌟 Goals
 
-> *"Great interfaces are invisible—they let users focus on what they want to accomplish."*
+- Build modern and responsive web applications
+- Improve UI/UX design skills
+- Contribute to open-source projects
+- Keep learning new web technologies
+
+---
+
+<p align="center">
+<i>"Design with purpose. Develop with passion."</i> ✨
+</p>
