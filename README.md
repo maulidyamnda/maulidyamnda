@@ -1,49 +1,61 @@
 <h1 align="center">Hi 👋, I'm Maulidya Amanda Putri</h1>
 
 <h3 align="center">
-Informatics Graduate | Full Stack Web Developer | Data Analyst
+💻 Frontend Developer | Informatics Graduate from Indonesia 🇮🇩
 </h3>
 
 <p align="center">
-Passionate about building web applications, analyzing data, and creating efficient digital solutions.
+I enjoy creating responsive, user-friendly, and modern web interfaces. Passionate about turning ideas into interactive digital experiences.
 </p>
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🎓 Bachelor's Degree in Informatics – Syiah Kuala University
-- 💼 Experienced in Web Development & Administration Systems
-- 🌱 Currently learning **Node.js**, **Express.js**, and **React**
-- 📊 Interested in **Data Analytics** & **Business Intelligence**
-- 🚀 Always eager to learn new technologies
+- 🎓 Bachelor's Degree in Informatics - Syiah Kuala University
+- 🌱 Currently learning **React.js** and improving my Frontend skills
+- 🎨 Passionate about UI/UX and responsive web design
+- 🚀 Love building clean and interactive web applications
+- 💡 Always excited to learn new technologies
 
 ---
 
 ## 🛠️ Tech Stack
 
-<p align="left">
+### Frontend
 
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,php,laravel,nodejs,express,mysql,firebase,flutter,git,github,figma,vscode,python" />
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,flutter" />
+</p>
 
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=figma,git,github,vscode" />
+</p>
+
+### Familiar With
+
+<p>
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql,firebase,python" />
 </p>
 
 ---
 
-## 📌 Featured Projects
+## 🚀 Featured Projects
 
-### 📚 E-Layanan Dinas Pendidikan Aceh
-> Web-based administration system built with Laravel.
+### 💬 Mobile Chat Application
+Flutter application with language translation feature.
 
-### 💬 Chat Application with Language Translation
-> Mobile application developed using Flutter.
+### 🏫 E-Layanan Dinas Pendidikan Aceh
+Web-based administration system built with Laravel.
 
-### 📈 Data Analysis Dashboard
-> Data visualization using Python, Pandas, Power BI, and Tableau.
+### 📊 Data Analysis Dashboard
+Interactive dashboard using Python and Power BI.
 
 ---
 
-## 📊 GitHub Stats
+## 📈 GitHub Stats
 
 <p align="center">
 
@@ -61,16 +73,15 @@ Passionate about building web applications, analyzing data, and creating efficie
 
 ---
 
-## 🎯 Currently Learning
+## 🌱 Currently Learning
 
 - ⚛️ React.js
-- 🌐 REST API Development
-- 🟢 Node.js & Express.js
-- 📊 Power BI
-- 🐍 Python for Data Analysis
+- 🎨 Tailwind CSS
+- 📱 Flutter
+- ✨ UI/UX Design
 
 ---
 
-## 💡 Fun Fact
+## 💡 Favorite Quote
 
-> *"Code. Learn. Improve. Repeat."* 🚀
+> *"Great interfaces are invisible—they let users focus on what they want to accomplish."*
